@@ -1,0 +1,28 @@
+# Motzkin Park Terrace. Everything public is open to search and answer engines.
+
+# Search and answer-engine crawlers (these decide whether the page can be shown or cited)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Everyone else. Crawling stays open; usage preferences are declared with Content-Signal
+# (contentsignals.org): appear in search and be used as live answer input, but not for model training.
+User-agent: *
+Content-Signal: ai-train=no, search=yes, ai-input=yes
+Allow: /
+
+# The thank-you and privacy pages carry their own noindex tags. Do NOT block them here:
+# a page blocked in robots.txt can never show Google its noindex.
+
+Sitemap: https://motzkingroup.com/sitemap.xml
