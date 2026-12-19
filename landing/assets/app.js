@@ -263,7 +263,7 @@
       status.textContent = "";
       if (form.company.value) { location.href = "thank-you.html"; return; } /* honeypot: pretend success */
       if (!validate()) return;
-      if (!CFG.webhookUrl) { status.textContent = "Booking is not available right now. Please call +91 93539 89884."; return; }
+      if (!CFG.webhookUrl) { status.textContent = "Booking is not available right now. Please call +91 93156 96236."; return; }
 
       var p = normPhone(), it = intent();
       var day = it === "visit" ? (($("input[name=day]:checked", form) || {}).value || "") : "";

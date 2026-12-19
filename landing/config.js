@@ -11,6 +11,6 @@ window.PT_CONFIG = {
   clarityId: "zha0422nki", // Microsoft Clarity project; loaded from assets/app.js and assets/thank-you.js
   popupDelayMs: 4000, // lead pop-up opens once per session after this delay
   turnstileSiteKey: "", // optional Cloudflare Turnstile site key; pair with TURNSTILE_SECRET in lead-sheet.gs
-  phoneTel: "+919353989884",
-  whatsapp: "919353989884",
+  phoneTel: "+919315696236",
+  whatsapp: "919315696236",
 };

@@ -23,7 +23,7 @@ Motzkin Park Terrace is a RERA-registered gated community of 48 leisure row hous
 | Clubhouse | G+3 clubhouse with gym, steam bath, yoga hall and indoor sports room; swimming pool and toddler's pool |
 | Handover | Planned March 2027 |
 | Price | On request. Ask for the price sheet; it lists everything included. |
-| Sales line | +91 93539 89884 |
+| Sales line | +91 93156 96236 |
 
 ## Floor plans (from the developer's brochure)
 
@@ -97,11 +97,11 @@ Drive times change with traffic; check the route on Google Maps (https://maps.ap
 
 **Are the pictures real?** Exterior images are artist's impressions. Interiors are a furnished sample home and are not standard. Only the construction pictures under "Ready by March 2027" show the work as built.
 
-**How do I visit the site?** Site visits are by appointment, every day. Use the booking form at https://motzkingroup.com/ or call +91 93539 89884. We confirm by phone and send the location on WhatsApp.
+**How do I visit the site?** Site visits are by appointment, every day. Use the booking form at https://motzkingroup.com/ or call +91 93156 96236. We confirm by phone and send the location on WhatsApp.
 
 ## Contact
 
 Motzkin Park Terrace, behind Indus International School, Thyvakanahally, Tyayakana Halli, Sarjapura–Attibele Road, Bengaluru, Karnataka 562125.
-Phone and WhatsApp: +91 93539 89884
+Phone and WhatsApp: +91 93156 96236
 
 Images are artist's impressions and indicative of style only. Specifications, areas and dates may change. This page is a reference and does not constitute an offer or contract. Images and content supplied by the developer.
